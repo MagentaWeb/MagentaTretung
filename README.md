@@ -8,6 +8,7 @@ This is a "project" for a better and self-hosted substitiute system. It is based
 - PHP 8.2+
 - Webserver
 - Your webserver's PHP module but enabled
+- For Apache PHP-FPM I think
 - A database server (on your server), one of these is ok:
     - MariaDB
     - MySQL
