@@ -1,3 +1,4 @@
 <?php
-// Fuck you
+// Database Connection
+// Development in progression...
 ?>
