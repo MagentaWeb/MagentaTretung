@@ -17,7 +17,7 @@ This is a "project" for a better and self-hosted substitiute system. It is based
     - My SQL Server (this Microsoft "Server" thing)
 
 ## Use it for what?
-Teacher and student timetables, subject and course assignment, substitiute plan and I don't know what else
+Teacher and student timetables, subject and course assignment, substitiute plan, I don't know
 
 ## Features
 - Developement state
