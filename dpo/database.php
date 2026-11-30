@@ -1,0 +1,3 @@
+<?php
+// Fuck you
+?>
