@@ -1,5 +1,5 @@
 # MagentaTretung Contribution Options
-Hello. I heard that you want to contribute to MagentaTretung? That's fine.
+Hello. YOU WANT TO CONTRI-, pardon, I heard that you want to contribute to MagentaTretung? That's fine.
 
 ## Contribution Options
 ### Code Contribution
