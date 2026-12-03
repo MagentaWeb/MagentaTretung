@@ -14,7 +14,7 @@ This is a "project" for a better and self-hosted substitiute system. It is based
     - MySQL
     - SQLite
     - PostgreSQL
-    - My SQL Server (this Microsoft "Server" thing)
+    - Microsoft SQL Server (this Microsoft "Server" thing)
 
 ## Use it for what?
 Teacher and student timetables, subject and course assignment, substitiute plan, I don't know
