@@ -1,5 +1,5 @@
 # MagentaTretung Architecture Support Table
-| Producttype           | Mobile                | Architecture            | Support Status          |
+| Producttype           | Platform              | Architecture            | Support Status          |
 |:----------------------|:---------------------:|:-----------------------:|------------------------:|
 | Client                | Mobile – Android      |          ARM64          |       **PLANNED**       |
 |                       |                       |          x86_64         |       **PLANNED**       |
