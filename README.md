@@ -24,7 +24,7 @@ This is a "project" for a better and self-hosted substitiute system. It is based
 Teacher and student timetables, subject and course assignment, substitiute plan, I don't know
 
 ## Features
-- Developement state
+\- Developement state
 
 ## "Comming soon™"-Features
 \- Teacher Timetables   
