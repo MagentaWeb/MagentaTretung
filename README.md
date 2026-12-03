@@ -1,6 +1,10 @@
 # MagentaTretung
 Our "software". Your infrastructre. Your school. Your hopefully good IT department.
 
+## Branch Details
+> [!NOTE]
+> This branch is for the webserver files
+
 ## What is this?
 This is a "project" for a better and self-hosted substitiute system. It is based on PHP and a database connection.
 
