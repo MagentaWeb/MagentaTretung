@@ -1,5 +1,5 @@
 # MagentaTretung Contribution Options
-Hello. YOU WANT TO CONTRI-, pardon, I heard that you want to contribute to MagentaTretung? That's fine.
+Hello, thank you very much for taking the time to contribute to MagentaTretung. However, for posts of any kind—well, screw that, I'll write it however I want: Hello. YOU WANT TO CONTRI-, pardon, I heard that you want to contribute to MagentaTretung? That's fine.
 
 ## Contribution Options
 ### Code Contribution
