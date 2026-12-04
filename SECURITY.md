@@ -13,31 +13,31 @@ This isn't even out yet
 REPORT IMMEDIATELY (include details, or we'll ignore it):   
 github@magentaweb.de   
 +4915566548142   
-legal.magentaweb.de/contactusplsnot
+[legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot)
 
 ### CVSS 9
 REPORT IMMEDIATELY (include details, or we'll ignore it):   
 github@magentaweb.de   
 +4915566548142   
-legal.magentaweb.de/contactusplsnot
+[legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot)
 
 ### CVSS 8
 REPORT IMMEDIATELY (include details, or we'll ignore it):   
 support@magentaweb.de   
 +4915566548142   
-legal.magentaweb.de/contactusplsnot
+[legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot)
 
 ### CVSS 7
 Let us know when you have time (AND DON'T FORGET THE DETAILS):   
-legal.magentaweb.de/contactusplsnot or support@magentaweb.de
+[legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot) or support@magentaweb.de
 
 ### CVSS 6
 Let us know when you have time (AND DON'T FORGET THE DETAILS):   
-legal.magentaweb.de/contactusplsnot or support@magentaweb.de
+[legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot) or support@magentaweb.de
 
 ### CVSS 5
 Yes... Send an email here or contact support via the website:   
-support@magentaweb.de or legal.magentaweb.de/contactusplsnot
+support@magentaweb.de or [legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot)
 
 ### CVSS 4
 We don't really care, but here's the email address: support@magentaweb.de
@@ -56,7 +56,7 @@ Our interest in a CVSS score of 0.0 to 0.9 is so low that Google would actually 
 
 ## Where to report
 E-Mail: support@magentaweb.de
-Form: legal.magentaweb.de/contactusplsnot (at the bottom of the page)
+Form: [legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot) (at the bottom of the page)
 Telephone (in the absolute case of an emergency): +49 15566 54 81 42
 GitHub Private Vulnerability Reporting (for ALL severity levels)
 > [!IMPORTANT]
