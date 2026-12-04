@@ -55,9 +55,9 @@ Thanks for reporting this. We'll probably look into it sometime this century. (B
 Our interest in a CVSS score of 0.0 to 0.9 is so low that Google would actually be happy if you just said “Yes” or ‘No’ when Maps asks, “Is there still a construction zone there bro?”, and stop bugging us (YOU'RE GOING TO FILE A REPORT ABOUT THIS, I'M FORCING YOU TO DO THAT)
 
 ## Where to report
-E-Mail: support@magentaweb.de
-Form: [legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot) (at the bottom of the page)
-Telephone (in the absolute case of an emergency): +49 15566 54 81 42
+E-Mail: support@magentaweb.de   
+Form: [legal.magentaweb.de/contactusplsnot](https://legal.magentaweb.de/contactusplsnot) (at the bottom of the page)   
+Telephone (in the absolute case of an emergency): +49 15566 54 81 42   
 GitHub Private Vulnerability Reporting (for ALL severity levels)
 > [!IMPORTANT]
 > Even though it might not sound or seem like we take everything rated CVSS 5 seriously, we do. While we do have a priority order for addressing CVSS-rated vulnerabilities (everyone does, really), we review every single report. EVERY ONE. WITHOUT EXCEPTION. As they say in Cologne: “Et kütt wie et kütt” (It is what it is).
