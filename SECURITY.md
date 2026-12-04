@@ -10,33 +10,33 @@ This isn't even out yet
 
 ## What do when...
 ### CVSS 10
-REPORT IMMEDIATELY (include details, or we'll ignore it):
-github@magentaweb.de
-+4915566548142
+REPORT IMMEDIATELY (include details, or we'll ignore it):   
+github@magentaweb.de   
++4915566548142   
 legal.magentaweb.de/contactusplsnot
 
 ### CVSS 9
-REPORT IMMEDIATELY (include details, or we'll ignore it):
-github@magentaweb.de
-+4915566548142
+REPORT IMMEDIATELY (include details, or we'll ignore it):   
+github@magentaweb.de   
++4915566548142   
 legal.magentaweb.de/contactusplsnot
 
 ### CVSS 8
-REPORT IMMEDIATELY (include details, or we'll ignore it):
-support@magentaweb.de
-+4915566548142
+REPORT IMMEDIATELY (include details, or we'll ignore it):   
+support@magentaweb.de   
++4915566548142   
 legal.magentaweb.de/contactusplsnot
 
 ### CVSS 7
-Let us know when you have time (AND DON'T FORGET THE DETAILS):
+Let us know when you have time (AND DON'T FORGET THE DETAILS):   
 legal.magentaweb.de/contactusplsnot or support@magentaweb.de
 
 ### CVSS 6
-Let us know when you have time (AND DON'T FORGET THE DETAILS):
+Let us know when you have time (AND DON'T FORGET THE DETAILS):   
 legal.magentaweb.de/contactusplsnot or support@magentaweb.de
 
 ### CVSS 5
-Yes... Send an email here or contact support via the website:
+Yes... Send an email here or contact support via the website:   
 support@magentaweb.de or legal.magentaweb.de/contactusplsnot
 
 ### CVSS 4
