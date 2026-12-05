@@ -34,3 +34,18 @@
 ## PEOPLE
 - An IT guy (preferably not an idiot) or
 - A(n) IT department (preferably not filled with idiots)
+
+## NETWORK
+- Preferably an internet connection
+- Preferably a working DNS resolution
+- Preferably a calis TLS certificate
+- Very preferably a firewall with configuration
+- Preferably open ports as we say it
+- Extremly preferably a router
+
+## ADMINISTRATOR
+- Preferably with the basic understanding with what a computer is and what it does
+- EXTREMLY preferably with the ability to read given documentation
+- REQUIRED the ability to make himself a coffee
+- Preferably with the ability to distinguish a server from a toster, and a cup of coffee and code
+- Preferably you should look at the PEOPLE list for this point
